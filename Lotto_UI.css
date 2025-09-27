@@ -1,67 +1,67 @@
 body{
-    margin:0;
-    padding:0;
+  margin: 0;
+  padding: 0;
 }
 .banner{
-    background-color: #4B89dc;
-    width:100%;
-    height:64px;
-    border: none;
-    margin-top:0px;
+  background-color: #4B89dc;
+  width:100%;
+  height:64px;
+  border: none;
+  margin-top:0px;
 }
 #begin_lo{
-    width:117px;
-    height:28px;
-    font-size: 20px;
-    color:white;
-    margin-top: 0px;
-    padding: 18px 0px 18px 40px;
-    font-weight: bold;
-    display: flex;
-    justify-content: center;
+  width: 117px;
+  height: 28px;
+  font-size: 20px;
+  color:white;
+  margin-top: 0px;
+  padding: 18px 0px 18px 40px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
 }
 .container{
-    display:flex;
-    justify-content: center;
-    flex-direction: column;
-    align-items: center;
+  display:flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
 }
 .main{
-    display:flex;
-    width:571px;
-    height: 516px;
-    flex-direction: column;
-    align-items: center;
-    margin-top: 100px;
-    border:0.5px solid #4B89dc;
-    box-shadow: 0px 0px 5px black;
-    border-radius: 8px;
+  display: flex;
+  width: 571px;
+  height: 516px;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 100px;
+  border:0.5px solid #4B89dc;
+  box-shadow: 0px 0px 5px black;
+  border-radius: 8px;
 }
 .title{
-    width: 571px;
-    height: 98px;
-    background-color: #4B89dc;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+  width: 571px;
+  height: 98px;
+  background-color: #4B89dc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 #h1{
-    color:white;
-    font-size: 24px;
-    font-weight: bold;
-    margin-block: 20px 5px;
+  color:white;
+  font-size: 24px;
+  font-weight: bold;
+  margin-block: 20px 5px;
 }
 #h2{
-    color:white;
-    font-size: 16px;
-    margin-top: 5px;
+  color:white;
+  font-size: 16px;
+  margin-top: 5px;
 }
 #text{
-    align-self: flex-start;
-    margin-left: 20px;
-    font-weight: bold;
+  align-self: flex-start;
+  margin-left: 20px;
+  font-weight: bold;
 	margin-top: 25px;
-    margin-bottom:0px;
+  margin-bottom:0px;
 }
 .number{
 	width: 500px;
@@ -84,9 +84,9 @@ body{
 }
 .star{
 	position: absolute;
-	height:20px;
-	width:20px;
-	bottom:30px;
+	height: 20px;
+	width: 20px;
+	bottom: 30px;
 }
 #yellow{
 	background-color: #fbc400;
@@ -117,7 +117,7 @@ body{
 	color:white;
 	font-size: 16px;
 	font-weight: bold;
-	border:none;
+	border: none;
 	border-radius: 8px;
 	margin-top: 30px;
 	cursor: pointer;
@@ -126,7 +126,7 @@ body{
 	width: 531px;
 	height: 1px;
 	background-color: #EEEEEE;
-	border:none;
+	border: none;
 	margin-top: 20px;
 	box-shadow: none;
 	margin-bottom:0px;
