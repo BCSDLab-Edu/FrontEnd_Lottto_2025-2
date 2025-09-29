@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <title>비기너 1주차 예시</title>
+</head>
+<body>
+  <div class="header">비기너 로또</div>
+  <div class="container">
+    <div class="content">
+      <div class="title-section">
+        <p class="title">로또 번호 생성기</p>
+        <p class="subtitle">행운의 번호를 생성해보세요!</p>
+      </div>
+
+      <div class="main-section">
+        <div class="number-container">
+          <div class="container-title">당첨 번호 생성</div>
+          <div class="ball-container">
+            <div class="ball" id="yellow">?</div>
+            <div class="ball" id="skyblue">?</div>
+            <div class="ball" id="red">?</div>
+            <div class="ball" id="gray">?</div>
+            <div class="ball" id="green">?</div>
+            <div class="ball" id="purple">?</div>
+            <div class="ball" id="orange">?
+              <img src="star.png" alt="star" class="star-icon">
+            </div>
+          </div>
+          <button class="blue-button">번호 생성하기</button>
+        </div>
+
+        <hr class="divider"/>
+
+        <div class="purchase-container">
+          <div class="container-title">로또 구매하기</div>
+          <form class="purchase-form">
+            <div class="input-group">
+              <label for="amount" class="amount-label">구매 금액:</label>
+              <input type="number" id="amount" name="amount" class="amount-input" placeholder="구매 수량을 입력해주세요"/>
+            </div>
+            <div class="total-amount">총 금액: 1,000원 (1장당 1,000원)</div>
+            <button class="blue-button">번호 생성하기</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

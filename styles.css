@@ -1,0 +1,155 @@
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.header {
+  background-color: #4B89DC;
+  color: white;
+  padding : 24px 70px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.content {
+  margin-top: 32px;
+}
+
+.title-section {
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+  padding-block: 22px;
+  background-color: #4B89DC;
+  width: 571px;
+  color: #FFF;
+  text-align: center;
+}
+
+.title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin-block: 9px 0;
+  font-weight: 400;
+}
+
+.main-section {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 20px 32px 20px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+  border-bottom-right-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.container-title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.ball-container {
+  display: flex;
+  gap: 32px;
+  margin-top: 16px;
+  justify-self: center;
+}
+
+.ball {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+#yellow {
+  background-color: #FBC400;
+}
+
+#skyblue {
+  background-color: #69C8F2;
+}
+
+#red {
+  background-color: #FF7272;
+}
+
+#gray {
+  background-color: #AAAAAA;
+}
+
+#green {
+  background-color: #B0D840;
+}
+
+#purple {
+  background-color: #B49FFF;
+}
+
+#orange {
+  background-color: #FF7F48;
+  position: relative;
+}
+
+.star-icon {
+  position: absolute;
+  top: -6px;
+  right: -1px;
+}
+
+.blue-button {
+  background-color: #4B89DC;
+  color: white;
+  width: 100%;
+  border: none;
+  border-radius: 5px;
+  padding-block: 10px 11px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 25px;
+}
+
+.divider {
+  width: 100%;
+  margin-block: 30px 23px;
+}
+
+.purchase-form {
+  margin-top: 17px;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.amount-input {
+  flex: 1;
+  padding: 11px 24px 11px 9px;
+  border: 1px solid #DDD;
+  border-radius: 4px;
+
+  &::placeholder {
+    font-size: 13px;
+    color: #8B8B8B;
+  }
+}
+
+.total-amount {
+  margin-top: 11px;
+}
