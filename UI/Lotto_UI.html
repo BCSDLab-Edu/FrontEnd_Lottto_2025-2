@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>로또 번호 생성기</title>
+  <link rel="stylesheet" href="Lotto_UI.css">
+</head>
+
+<body>
+  <div class="container">
+    <dialog class="modal">
+     <div class="modal_container">
+      <div id="result_title">당첨 결과</div>
+      <div class="winning_container">
+        <div class="result_text">
+          <p class="classification">일치 갯수</p>
+          <p class="classification">당첨금</p>
+          <p class="classification">당첨 갯수</p>
+        </div>
+        <div class="result_text">
+          <p class="winning">3개</p>
+          <p class="winning">5000원</p>
+          <p class="winning" id="number_3">0개</p>
+        </div>
+        <div class="result_text">
+          <p class="winning">4개</p>
+          <p class="winning">50,000원</p>
+          <p class="winning" id="number_4">0개</p>
+        </div>
+        <div class="result_text">
+          <p class="winning">5개</p>
+          <p class="winning">150,000원</p>
+          <p class="winning" id="number_5">0개</p>
+        </div>
+        <div class="result_text">
+          <p class="winning_bonus">5개+보너스</p>
+          <p class="winning">15,000,000원</p>
+          <p class="winning" id="number_bonus">0개</p>
+        </div>
+        <div class="result_text">
+          <p class="winning">6개</p>
+          <p class="winning">200,000,000원</p>
+          <p class="winning" id="number_all">0개</p>
+        </div>
+      </div>
+      <div id="money">
+        <p id="how_much">당신의 당첨금은 총 xxx원입니다.</p>
+      </div>
+      <button class="close_button">닫기</button>
+     </div>
+    </dialog>
+    <div class="banner">
+      <div id="begin_lo">비기너 로또</div>
+    </div>
+    <div class="main">
+      <div class="title">
+        <p id="h1">로또 번호 생성기</p>
+        <p id="h2">행운의 번호를 생성해보세요!</p>
+      </div>
+      <p id="text">당첨 번호 생성</p>
+      <div class="number">
+        <div class="circle" id="yellow">?</div>
+        <div class="circle" id="blue">?</div>
+        <div class="circle" id="red">?</div>
+        <div class="circle" id="gray">?</div>
+        <div class="circle" id="green">?</div>
+        <div class="circle" id="purple">?</div>
+        <div class="circle" id="orange">?
+          <img class="star" src="star.png" alt="Star Icon">
+        </div>
+      </div>
+      <button class="button" id="create_num">번호 생성하기</button>
+      <hr id="line"/>
+      <p id="text">로또 구매하기</p>
+      <div class="buy_num">구매 수량: 
+        <input class="input" placeholder="구매 수량을 입력해주세요.">
+      </div>
+      <div id="error"></div>
+      <span class="price">총 금액: 
+        <span id="price_value">0원 </span>
+        <span id="won">(1장당 1,000원)</span>
+      </span>
+      
+      <button class="purchase_button">구매하기</button>
+    </div>
+  </div>
+</body>
+<script type="module" src="Lotto_UI.js"></script>
+</html>
